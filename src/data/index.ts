@@ -120,6 +120,7 @@ export interface MetaHero {
 
 export interface MetaSnapshot {
     snapshot: string;
+    patch?: string | null;
     source: string;
     attribution: string;
     url: string;

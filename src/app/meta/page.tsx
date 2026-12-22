@@ -41,7 +41,7 @@ export default function MetaPage() {
                         <span>{meta.heroes.length} heroes measured</span>
                         <span>/</span>
                         <a href={meta.url} target="_blank" rel="noreferrer" className="transition-colors hover:text-accent">
-                            MythicLab
+                            MLBBDex
                         </a>
                     </div>
                 }
@@ -90,7 +90,7 @@ export default function MetaPage() {
                     <p>{meta.source}</p>
                     <p className="normal-case tracking-normal">{meta.attribution}</p>
                     <p>
-                        Tier letters follow MythicLab&apos;s power score (win rate, pick and ban pressure, pro lift). Pick rates are
+                        Tier letters come from MLBBDex&apos;s tier list, which weighs win rate and ban pressure. Pick rates are
                         unreliable for heroes picked under 0.5% of matches.
                     </p>
                 </div>

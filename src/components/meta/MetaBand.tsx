@@ -126,7 +126,7 @@ export default function MetaBand() {
                         rel="noreferrer"
                         className="transition-colors hover:text-accent"
                     >
-                        via MythicLab
+                        via MLBBDex
                     </a>
                     <span className="text-faint">/</span>
                     <Link href="/meta" className="transition-colors hover:text-accent">

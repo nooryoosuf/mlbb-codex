@@ -1,15 +1,16 @@
 """Fetch live ranked hero rates (win / pick / ban) for the meta board.
 
-Source: MythicLab's public tier-list endpoint, which republishes the official
-Mobile Legends ranked statistics (all ranks, rolling 7 days). The response
-asks to be credited and linked; we keep its attribution text in the dataset
-and surface it in the UI.
+Source: MLBBDex's hero statistics pages, which republish the official Mobile
+Legends ranked statistics (all ranks, rolling 7 days) together with tier
+letters. The site asks to be credited and linked; we keep its attribution in
+the dataset and surface it in the UI.
 
 Usage:
     python scripts/fetch_meta.py [--refresh]
 
 Output: src/data/meta.json (heroes matched to our slugs).
 """
+import html
 import json
 import os
 import re
@@ -21,55 +22,96 @@ import requests
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "scripts", ".cache", "meta.json")
 OUT = os.path.join(ROOT, "src", "data", "meta.json")
-URL = "https://mythiclab.app/api/tier-list"
+BASE = "https://mlbbdex.com/en/statistics"
 UA = {"User-Agent": "mlbb-codex/1.0 (+https://github.com/nooryoosuf/mlbb-codex)"}
-LANES = {"exp": "Exp Lane", "gold": "Gold Lane", "mid": "Mid Lane", "jungle": "Jungle", "roam": "Roam"}
+LANE_NAMES = {
+    "exp lane": "Exp Lane",
+    "gold lane": "Gold Lane",
+    "mid lane": "Mid Lane",
+    "jungle": "Jungle",
+    "roam": "Roam",
+}
 
 
-def normalize(value: str) -> str:
-    value = value.replace("&", "and")
-    return re.sub(r"[^a-z0-9]+", "", value.lower())
-
-
-def fetch_tier_list() -> dict:
-    """Tier list includes the letters; the endpoint rate-limits aggressively."""
-    delay = 20
-    for attempt in range(4):
-        response = requests.get(URL, headers=UA, timeout=60)
-        if response.status_code == 429:
-            wait = int(response.headers.get("Retry-After", 0) or delay)
-            print(f"  429, waiting {wait}s (attempt {attempt + 1}/4)", flush=True)
-            time.sleep(wait)
-            delay = min(delay * 2, 120)
+def normalize_lane(value: str) -> str:
+    parts = []
+    for lane in value.split(","):
+        lane = lane.strip()
+        if not lane:
             continue
-        response.raise_for_status()
-        return response.json()
-    raise RuntimeError("tier list unavailable")
+        canonical = LANE_NAMES.get(lane.lower(), lane)
+        if canonical not in parts:
+            parts.append(canonical)
+    return " / ".join(parts)
 
 
-def fetch_official_rates() -> dict:
-    """Fallback: same official numbers without tier letters."""
-    response = requests.get(f"{URL.replace('tier-list', 'official-rates')}?period=7&rank=101", headers=UA, timeout=60)
-    response.raise_for_status()
-    rows = response.json().get("rows", [])
-    return {
-        "snapshot": "live",
-        "source": "mobilelegends.com/rank (official) - all ranks, past 7 days",
-        "attribution": (
-            "Data: official Mobile Legends ranked statistics (all ranks, rolling 7 days) "
-            "via MythicLab. MythicLab is an independent fan site, not affiliated with Moonton."
-        ),
-        "heroes": [
+def parse_page(text: str) -> dict:
+    snapshot_match = re.search(r'<time[^>]*datetime="(\d{4}-\d{2}-\d{2})', text, flags=re.I)
+    patch_match = re.search(r"Patch\s+(\d+\.\d+\.\d+[a-z]?)", text)
+    total_match = re.search(r"to \d+ of (\d+)", text)
+
+    heroes = []
+    for row in re.findall(r'<tr role="row">(.*?)</tr>', text, flags=re.S):
+        slug_match = re.search(r'href="/en/heroes/([^"]+)"', row)
+        name_match = re.search(r"<b>([^<]+)", row)
+        meta_match = re.search(r"<small>.*?<span>([^<]+)</span></small>", row, flags=re.S)
+        tier_match = re.search(r'data-tier="([^"]+)"[^>]*class="crest', row)
+
+        def rate(column: str):
+            match = re.search(rf'data-column="{column}"[^>]*>([\d.]+)%', row)
+            return float(match.group(1)) if match else None
+
+        if not (slug_match and name_match):
+            continue
+
+        name = html.unescape(name_match.group(1)).rstrip("*").strip()
+        meta = html.unescape(meta_match.group(1)).strip() if meta_match else ""
+        lane_text = meta.split("·")[-1] if "·" in meta else ""
+
+        heroes.append(
             {
-                "hero": row["hero"],
-                "lane": "",
-                "tier": None,
-                "winRate": row.get("win"),
-                "pickRate": row.get("pick"),
-                "banRate": row.get("ban"),
+                "slug": slug_match.group(1),
+                "name": name,
+                "lane": normalize_lane(lane_text),
+                "tier": tier_match.group(1) if tier_match else None,
+                "winRate": rate("win"),
+                "pickRate": rate("pick"),
+                "banRate": rate("ban"),
             }
-            for row in rows
-        ],
+        )
+
+    return {
+        "snapshot": snapshot_match.group(1) if snapshot_match else None,
+        "patch": patch_match.group(1) if patch_match else None,
+        "total": int(total_match.group(1)) if total_match else None,
+        "heroes": heroes,
+    }
+
+
+def fetch_all() -> dict:
+    response = requests.get(BASE, headers=UA, timeout=60)
+    response.raise_for_status()
+    first = parse_page(response.text)
+    heroes = list(first["heroes"])
+
+    total = first["total"] or len(heroes)
+    page = 2
+    while len(heroes) < total and page <= 20:
+        url = f"{BASE}/page/{page}"
+        response = requests.get(url, headers=UA, timeout=60)
+        response.raise_for_status()
+        parsed = parse_page(response.text)
+        if not parsed["heroes"]:
+            break
+        heroes.extend(parsed["heroes"])
+        print(f"  page {page}: {len(parsed['heroes'])} heroes", flush=True)
+        page += 1
+        time.sleep(0.3)
+
+    return {
+        "snapshot": first["snapshot"],
+        "patch": first["patch"],
+        "heroes": heroes,
     }
 
 
@@ -78,29 +120,26 @@ def main() -> None:
         payload = json.load(open(CACHE, encoding="utf-8"))
         print(f"cache: {len(payload.get('heroes', []))} heroes")
     else:
-        try:
-            payload = fetch_tier_list()
-        except Exception as exc:
-            print(f"tier list failed ({exc}); using official rates", flush=True)
-            payload = fetch_official_rates()
+        payload = fetch_all()
+        os.makedirs(os.path.dirname(CACHE), exist_ok=True)
         json.dump(payload, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         print(f"fetched {len(payload.get('heroes', []))} heroes")
 
-    heroes = json.load(open(os.path.join(ROOT, "src", "data", "heroes.json"), encoding="utf-8"))
-    by_name = {normalize(hero["name"]): hero for hero in heroes}
+    source_heroes = json.load(open(os.path.join(ROOT, "src", "data", "heroes.json"), encoding="utf-8"))
+    known = {hero["slug"]: hero for hero in source_heroes}
 
     rows = []
     unmatched = []
     for entry in payload.get("heroes", []):
-        hero = by_name.get(normalize(entry["hero"]))
+        hero = known.get(entry.get("slug"))
         if not hero:
-            unmatched.append(entry["hero"])
+            unmatched.append(entry.get("name", entry.get("slug")))
             continue
         rows.append(
             {
                 "slug": hero["slug"],
                 "name": hero["name"],
-                "lane": LANES.get(entry.get("lane", ""), entry.get("lane", "").title()),
+                "lane": entry.get("lane") or (hero.get("lanes") or [""])[0],
                 "tier": entry.get("tier"),
                 "winRate": entry.get("winRate"),
                 "pickRate": entry.get("pickRate"),
@@ -109,17 +148,28 @@ def main() -> None:
         )
 
     rows.sort(key=lambda row: (-(row["winRate"] or 0), row["name"]))
-    missing = sorted(set(hero["name"] for hero in heroes) - set(row["name"] for row in rows))
+    matched_slugs = {row["slug"] for row in rows}
+    missing = sorted(hero["name"] for hero in source_heroes if hero["slug"] not in matched_slugs)
 
+    patch = payload.get("patch")
+    snapshot = payload.get("snapshot")
     out = {
-        "snapshot": payload.get("snapshot"),
-        "source": payload.get("source"),
-        "attribution": payload.get("attribution"),
-        "url": "https://mythiclab.app/tier-list",
+        "snapshot": snapshot,
+        "patch": patch,
+        "source": (
+            "MLBBDex hero statistics — all ranks, rolling 7 days"
+            + (f", patch {patch}" if patch else "")
+        ),
+        "attribution": (
+            "Data: MLBBDex tier list and statistics, derived from official Mobile Legends ranked "
+            "data. MLBBDex is an independent fan site, not affiliated with Moonton. Cite the page "
+            "URL — numbers change as the meta moves."
+        ),
+        "url": "https://mlbbdex.com/en/statistics",
         "heroes": rows,
     }
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print(f"matched={len(rows)} unmatched={unmatched} no_rate={missing}")
+    print(f"snapshot={snapshot} patch={patch} matched={len(rows)} unmatched={unmatched} no_rate={missing}")
     print(f"wrote {OUT}")
 
 

@@ -8,7 +8,7 @@ import { heroPortrait } from "@/lib/images";
 import { heroes, meta, type MetaHero } from "@/data";
 
 type SortKey = "winRate" | "pickRate" | "banRate" | "tierRank";
-const TIER_ORDER: Record<string, number> = { S: 5, A: 4, B: 3, C: 2, D: 1 };
+const TIER_ORDER: Record<string, number> = { "S+": 6, S: 5, A: 4, B: 3, C: 2, D: 1 };
 const SORTS: { key: SortKey; label: string }[] = [
     { key: "banRate", label: "Ban" },
     { key: "pickRate", label: "Pick" },
@@ -50,7 +50,7 @@ export default function MetaTable() {
                 </div>
                 <div className="flex flex-wrap items-center gap-1.5">
                     <span className="mr-1 font-mono text-[9px] uppercase tracking-[0.16em] text-faint">Tier</span>
-                    {["all", "S", "A", "B", "C", "D"].map((option) => (
+                    {["all", "S+", "S", "A", "B", "C", "D"].map((option) => (
                         <button
                             key={option}
                             type="button"

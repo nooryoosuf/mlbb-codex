@@ -37,8 +37,9 @@ The site has no runtime data fetching. Two sources are merged at build time:
   hero relations.
 - **Mobile Legends Wiki (Fandom)** — vertical 9:16 skin posters (CC BY-SA) and
   patch-note wikitext.
-- **MythicLab** (`mythiclab.app`) — official ranked win/pick/ban rates and tier
-  letters, republished from `mobilelegends.com/rank`. Credited in the UI.
+- **MLBBDex statistics** (`mlbbdex.com/en/statistics`) — official ranked
+  win/pick/ban rates and tier letters for all heroes, updated per patch.
+  Credited in the UI.
 
 ```bash
 python scripts/fetch_mlbbdex.py    # cached fetch -> scripts/.cache/mlbbdex/
@@ -60,7 +61,7 @@ src/data/heroes.json      134 heroes, 586 skills, 1062 skins, relations, lore
 src/data/items.json       102 items with stats and icons
 src/data/patches.json     276 patch links
 src/data/skin_art.json    9:16 skin posters that exist on the Wiki
-src/data/meta.json        133 ranked hero rate rows + snapshot
+src/data/meta.json        134 ranked hero rate rows + snapshot
 src/data/patch_notes.json 6 most recent patches, flattened sections
 public/heroes/          <slug>.webp portraits (240x390)
 public/splash/          <slug>.webp splash art (1280x720)
@@ -115,4 +116,4 @@ npm run build
 Unofficial fan project. Hero data and artwork belong to Moonton. Wiki-derived data
 and 9:16 skin posters are used under CC BY-SA via MLBBDex and the Mobile Legends
 Wiki. Ranked statistics are republished from Moonton's official rank data through
-MythicLab. Not affiliated with Moonton or Mobile Legends.
+MLBBDex. Not affiliated with Moonton or Mobile Legends.

@@ -3,6 +3,100 @@
 "attribution": "Patch notes adapted from the Mobile Legends Wiki (CC BY-SA).",
 "patches": [
 {
+"version": "2.2.38",
+"title": "Patch Notes 2.2.38",
+"link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.38",
+"date": "16 December 2026",
+"highlights": [
+"New Hero: Dori, the Shepherd of Smiles",
+"Hero Adjustments for numerous heroes, including Masha, Ruby, and Lancelot",
+"Battlefield Adjustments: Exp Lane Siege Minion, Retribution, Jungle Area, and more",
+"Ranked Mode S43, Preparation Revamp, and Bang Bang Mode",
+"Buffed: Ruby, Argus, Uranus, Lukas, Aldous, X.Borg +2.",
+"Nerfed: Masha, Barats."
+],
+"intro": ": This page contains patch notes released on the Official Server.\n\nAn update for Mobile Legends: Bang Bang has been released on the Original Server for the month of December 2026. This includes the new hero Dori, along with hero adjustments, battlefield changes, system optimizations, and the introduction of the Bang Bang Mode.\n\nThe update was released in December 2026.",
+"designers": "We've noticed that in the current meta, EXP Lane heroes often weren't the highest-level heroes, trailing Junglers. We'll significantly increase the EXP available in the EXP Lane and reduce the EXP Junglers earn, while compensating them in other ways. Most EXP Lane heroes will also gain more from each skill level: their skills will deal less damage early on but more in the mid and late game. This will make them stronger in the EXP Lane while preventing them from overwhelming Gold Lane Marksmen with overly high early-game base skill values.\n\nIn this patch, we've also adjusted bounties, jungle area protection, Retribution damage, and respawn times, among other mechanics. The goal is to give teams that fall behind more chances to turn the match around.",
+"changes": {
+"buff": 92,
+"nerf": 41,
+"adjust": 25
+},
+"sections": [
+{
+"title": "From The Designers",
+"body": "We've noticed that in the current meta, EXP Lane heroes often weren't the highest-level heroes, trailing Junglers. We'll significantly increase the EXP available in the EXP Lane and reduce the EXP Junglers earn, while compensating them in other ways. Most EXP Lane heroes will also gain more from each skill level: their skills will deal less damage early on but more in the mid and late game. This will make them stronger in the EXP Lane while preventing them from overwhelming Gold Lane Marksmen with overly high early-game base skill values.\n\nIn this patch, we've also adjusted bounties, jungle area protection, Retribution damage, and respawn times, among other mechanics. The goal is to give teams that fall behind more chances to turn the match around."
+},
+{
+"title": "I. New Hero",
+"body": ""
+},
+{
+"title": "II. Hero Adjustments",
+"body": ": The following uses Buff Nerf Adjust to indicate Buff, Nerf, and Adjustment.\n\nHeroes with major changes in this patch:\nMasha Nerf, Ruby Buff, Lancelot Buff\n\nMasha Nerf\n: Reduced Masha's mobility and crowd control while improving her laning strength and wave clear. Also increased the benefits of raising skill levels as part of the Exp Lane hero adjustments.\n\n: Passive Buff\n• Dealing damage to creeps no longer grants Feral.\n• New Effect: Skills can now break the target's Wound.\n• Enhanced Basic Attacks After Breaking a Wound: 3 → 2\n• Enhanced Basic Attack Damage: 2 (+ 0.2 × hero level + 0.5% Extra Physical Attack)% of the target's Max HP → (3.5 + 0.1 × hero level + 1% Extra Physical Attack)% of the target's Max HP\n• Enhanced Basic Attack HP Recovery: (3% + 0.2 × hero level)% of own Max HP → 100 + 100 × hero level (50% of this amount against non-hero units)\n• New Effect: Masha's skills now also inflict Wounds when dealing damage to minions.\n• Removed Effect: Masha no longer gains Resilience while Feral.\n• Movement Speed Bonus While Feral: 15% (+ 1% × Hero Level) → 15% at all levels\n• Attack Speed Bonus While Feral: 15% + (1% × Hero Level) → 60% at all levels\n\n: Skill 1 Adjust\n• Damage: 250/290/330/370/410/450 (+ 55% Total Physical Attack) → 200/230/270/320/380/450 (+ 80% Total Physical Attack)\n• Removed Effect: Extra damage to minions.\n\n: Skill 2 Nerf\n• Removed Effect: Losing an HP bar no longer resets skill cooldowns.\n• Slow Effect: 50% for 1s → 30% for 1.5s\n• Damage: 60-240 (+ 40% Extra Physical Attack) → 100-175 (+ 25% Total Physical Attack)\n\n: Ultimate Nerf\n• Damage: 300/450/600 (+ 50% Extra HP) → 200/350/600 (+ 120% Total Physical Attack)\n• Stun Duration: 1s → 0.5s\n\nRuby Buff\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments.\n\n: Skill 1 Buff\n• Scythe Damage: 280/320/360/400/440/480 (+ 110% Total Physical Attack) → 250/290/340/400/470/550 (+ 120% Total Physical Attack)\n• Shockwave Damage: 140/160/180/200/220/240 (+ 55% Total Physical Attack) → 125/145/170/200/235/275 (+ 60% Total Physical Attack)\n\n: Skill 2 Nerf\n• Damage Per Hit: 60-185 (+ 55% Total Physical Attack) → 85-185 (+ 35% Total Physical Attack)\n\n: Ultimate Buff\n• Base Damage: 600/900/1,200 → 600/825/1,200\n• Cooldown: 40-30s → 36-24s\n\nArgus Buff\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments.\n\n: Skill 2 Buff\n• Damage: 120/132/144/156/168/180 (+ 100% Total Physical Attack) → 130/150/175/205/240/280 (+ 80% Total Physical Attack)\n\n: Ultimate Buff\n• Base Damage: 300/450/600 → 300/450/700\n\nUranus Buff\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments.\n\n: Skill 1 Buff\n• Base Damage: 155/175/195/215/235/255 → 140/165/195/230/270/315\n• Magic Bonus: 30% → 60%\n\n: Ultimate Buff\n• Basic Regen: 200/300/400 → 200/350/600\n\nFreya Adjust\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. However, Freya was already strong in this patch, so we've reduced her Physical Bonus for balance.\n\n: Skill 2 Adjust\n• Base Damage: 150/180/210/240/270/300 → 130/155/185/220/260/305\n\n: Ultimate Adjust\n• Base Damage: 300/425/550 → 300/425/600\n• Enhanced Basic Attack Damage: 100/150/200 (+ 70% Total Physical Attack) → 100/150/240 (+ 60% Total Physical Attack)\n\nBarats Nerf\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. However, Barats was already strong in this patch, so we've reduced his Physical Bonus for balance.\n\n: Skill 1 Nerf\n• Oil Base Damage: 60/80/100/120/140/160 → 60/75/92/112/135/160\n• Detonation Damage: 120/160/200/240/280/320 (+ 180% Total Physical Attack) → 120/150/185/225/270/320 (+ 150% Total Physical Attack)\n\n: Ultimate Buff\n• Impact Base Damage: 120/160/200 → 120/160/240\n• Explosion Base Damage: 180/240/300 → 180/240/360\n\nLukas Buff\n: As part of the Exp Lane hero adjustments, we've instead increased Lukas's early-game damage because his laning was relatively weak.\n\n: Skill 1 Buff\n• Pulverize Damage: 400/480/560/640/720/800 → 500/540/590/650/720/800\n\nAldous Buff\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments.\n\n: Skill 1 Buff\n• Base Damage: 200/250/300/350/400/450 → 200/250/310/380/460/550\n\nX.Borg Buff\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments.\n\n: Skill 1 Buff\n• Base Damage: 25/40/55/70/85/100 → 60/75/95/120/150/185\n• Physical Bonus: 60% Total Physical Attack → 40% Total Physical Attack\n\n: Ultimate Buff\n• Fire Damage per Hit: 90/100/110 (+ 60% Extra Physical Attack) (+ 45% Magic Power) → 40/55/80 (+ 40% Total Physical Attack) (+ 40% Magic Power)\n• Denotation Base True Damage: 300/500/700 → 300/500/800\n\nDyrroth Adjust\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments. However, Dyrroth's laning was too strong in this patch, so we've reduced his early-game strength and increased his late-game strength.\n\n: Passive Adjust\n• Enhanced Basic Attack Circle Strike Damage: 152%–180% Total Physical Attack → 100 (+ 25 × Hero Level) (+ 75% Total Physical Attack)\n• HP Recovery on Hitting Heroes: 7.2%-10% of Dyrroth's Max HP → 5%-12% of Dyrroth's Max HP (scales with hero level)\n\n: Skill 1 Adjust\n• Slightly reduced Skill 1's backswing time.\n• Slightly increased the projectile speed of enhanced Skill 1.\n• Damage: 240/296/352/408/464/520 (+ 60% Total Physical Attack) → 200/270/315/365/420/480 (+ 70% Total Physical Attack)\n\nSilvanna Buff\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments.\n\n: Skill 2 Buff\n• Base Damage: 165/183/201/219/237/255 → 150/170/195/225/260/300\n\n: Ultimate Buff\n• Base Damage: 350/500/650 → 350/500/700\n\nYu Zhong Buff\n: We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments.\n\n: Skill 1 Buff\n• Inner Circle Base Damage: 220/280/340/400 → 200/260/340/440\n\n: Ultimate Buff\n• Base Max HP Inc"
+},
+{
+"title": "III. Battlefield Adjustments",
+"body": ""
+},
+{
+"title": "IV. System Adjustments",
+"body": ""
+},
+{
+"title": "V. Mode Adjustments",
+"body": ""
+}
+]
+},
+{
+"version": "2.2.23",
+"title": "Patch Notes 2.2.23",
+"link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23",
+"date": "11 November 2026",
+"highlights": [
+"Revamped Hero: Popol and Kupa, the Icefield Companions",
+"Hero Adjustments for 13 heroes, including Xavier, Lunox, and Freya",
+"Battlefield Adjustments: Chastise Pauldron, Antique Cuirass, and Sprint",
+"Card Brawl mode available",
+"Buffed: Xavier, Lunox, Freya, Aldous, Kaja.",
+"Nerfed: Gloo, Masha, Atlas."
+],
+"intro": ": This page contains patch notes released on the Official Server.\n\nAn update for Mobile Legends: Bang Bang has been released on the Original Server for the month of November, year 2026. This includes the revamped hero Popol and Kupa, along with hero adjustments, equipment changes, and the introduction of the Card Brawl mode.\n\nThe update was released on 11 November 2026, 00:00 server time.",
+"designers": "In this patch, we've made adjustments to some overly strong heroes and optimized a few underused heroes.\n\nWe've also made changes in response to a growing trend in high-rank matches, where Fighters take the Gold Lane and Roaming Tanks take the EXP Lane. These changes aim to help the traditional heroes in both lanes reclaim their positions. We'll continue to monitor the impact of these changes.",
+"changes": {
+"buff": 44,
+"nerf": 34,
+"adjust": 16
+},
+"sections": [
+{
+"title": "From The Designers",
+"body": "In this patch, we've made adjustments to some overly strong heroes and optimized a few underused heroes.\n\nWe've also made changes in response to a growing trend in high-rank matches, where Fighters take the Gold Lane and Roaming Tanks take the EXP Lane. These changes aim to help the traditional heroes in both lanes reclaim their positions. We'll continue to monitor the impact of these changes."
+},
+{
+"title": "I. Revamped Hero",
+"body": ""
+},
+{
+"title": "II. Hero Adjustments",
+"body": ": The following uses Buff Nerf Adjust to indicate Buff, Nerf, and Adjustment.\n\nHeroes with major changes in this patch:\nXavier Buff, Lunox Buff, Freya Buff, Gloo Nerf, Masha Nerf, Lukas Adjust, Aldous Buff, Atlas Nerf, Karrie Adjust, Kaja Buff, Kagura Adjust, Uranus Adjust, and Melissa Buff\n\nXavier Buff\n: To help Xavier deal more substantial AOE damage in team fights, we've shifted the damage of Skill 2 (Mystic Barrier) to the activation of Mystic Field. We've also smoothed out the feel of his skills to improve his mobility.\n\n: Passive Buff\n• Movement Speed Bonus: 50% → 60%. The bonus now decays more slowly.\n\n: Skill 1 Buff\n• Reduced the backswing time by 50%.\n\n: Skill 2 Buff\n• Reduced the backswing time by 50%.\n• Removed Mystic Barrier's direct damage.\n• Mystic Field Damage: 220-345 (+65% Total Magic Power) → 440-690 (+130% Total Magic Power)\n• Fixed an issue where Mystic Field Damage could not trigger the passive's Movement Speed bonus.\n\nLunox Buff\n: Lunox's Passive had little impact until the late game, and few equipment options worked well with its stat conversion. We've adjusted it accordingly.\n: We've also increased the early-game damage of Lunox's Skill 2 and improved the control feel of her Ultimate. These changes aim to ensure she has enough damage output in the early-to-mid game.\n\n: Passive Buff\n• When the balance is shifted to the Power of Order, immediately gain 10% Spell Vamp.\n• When the balance is shifted to the Power of Chaos, immediately gain 10% Magic Penetration.\n\n: Skill 2 (Power of Chaos) Buff\n• Extra Percentage Damage: 2.5%-5% → 3.5%-5%\n• Percentage of Extra Damage to Creeps: 1.5%-3% → 2.1%-3%\n\n: Ultimate (Power of Chaos) Nerf\n• Reduced the dash's foreswing time by 50%.\n• Damage: 250-450 (+ 100% Total Magic Power) → 150-300 (+135% Total Magic Power)\n\nFreya Buff\n: To help Freya shine in the Exp Lane, we've increased her strength outside of her Ultimate while reducing how frequently she can use it.\n\n: Passive Buff\n• Consuming a Sacred Orb causes the next Basic Attack to recover 20 (+ 3 x Hero Level) (+20% Total Physical Attack) HP.\n\n: Ultimate Nerf\n• Cooldown: 44-28s → 60-44s\n• Removed the HP Regen effect from Basic Attacks during the Ultimate.\n• Damage of Enhanced Basic Attack (During Ultimate): 30-60 (+ 100% Total Physical Attack) → 100-200 (+70% Total Physical Attack)\n• New Effect: Gains 30 Movement Speed while the Ultimate is active.\n\nGloo Nerf\n: We've noticed that Gloo was somewhat too strong, making it difficult for opponents to counter him. We've decided to reduce his strength.\n\n: Skill 1 Nerf\n• Immobilizing Time: 0.8s → 0.6s\n• Explosion Damage: 250-400 (+12% Extra HP) → 230-380 (+11% Extra HP)\n\n: Skill 3 Nerf\n• Damage Transfer Ratio: 80% → 60%\n\nMasha Nerf\n: To improve Masha's lane clear and help her push minion waves faster, we've moved the slow effect to Skill 2. This lets her keep chasing after dashing to an enemy and follow up with Basic Attacks to deal damage by breaking Wounds. We've also narrowed Skill 2's path to reduce cases where nearby enemies block her dash when retreating. To balance this, we've reduced Skill 1's and Skill 2's damage. We've also optimized how Wounds are triggered. We've slightly reduced the effectiveness of her claw strikes.\n\n: Passive Adjust\n• New Effect: Skill hits randomly replace one of the target's existing Wounds with a new one in the direction of the hit.\n• Extra Physical Damage: (3 + 1% Extra Physical Attack + 0.3 x Hero Level)% Max HP → (2 + 0.5% Extra Physical Attack + 0.2 x Hero Level)% Max HP\n• HP Regen: 4-10% Max HP → 3-6% Max HP\n\n: Skill 1 Adjust\n• Damage Bonus: 70% → 55%\n• Damage to Minions: 100%-150% → 150%-200%\n• Removed Effect: Hitting an enemy hero slowed them by 50% for 1s.\n\n: Skill 2 Buff\n• New Effect: Hitting an enemy hero with the slash slows them by 50% for 1s.\n• Effect Adjustment: Reduced Skill 2's path width by 20%.\n• Damage: 120-240 (+ 80% Extra Physical Attack) → 60-240 (+40% Extra Physical Attack)\n\nLukas Adjust\n: Despite being a fighter, Lukas relied too heavily on full-damage builds and played more like an assassin. We've increased his base damage and reduced his Physical Attack scaling to make defensive builds more viable and encourage a fighter playstyle.\n\n:  Buff\n• Base HP: 2550 → 2620\n• Base Physical Defense: 21 → 23\n\n: Skill 1 Adjust\n• Pulverize Damage: 280-580 (+ 120% Total Physical Attack) → 400-800 (+ 60% Total Physical Attack)\n• Spin Damage: 80-180 (+45% Total Physical Attack) → 95-235 (+25% Total Physical Attack)\n• HP Regen: 6% of Max HP → 8% of Max HP\n\nAldous Buff\n: Reduced Aldous's downtime between trades during the laning phase and increased his late-game Damage Reduction.\n\n: Skill 2 Buff\n• Cooldown: 12-9.5s → 8s at all levels\n• Damage Reduction: 30% at all levels → 30%-55%\n\nAtlas Nerf\n: Atlas's Passive was freezing enemies too often, so we've shortened Frigid Breath's duration and increased the freeze cooldown. To compensate, we've increased his Physical and Magic Defense bonuses to help him withstand more damage after engaging.\n\n: Passive Nerf\n• Frigid Breath Duration: 5s → 4s\n• Freeze Cooldown: 2.5s → 4s\n• Physical & Magic Defense gained during Frigid Breath: 20 (+0.5% Extra HP) → 20 (+0.7% Extra HP)\n\nKarrie Adjust\n: Improved Karrie's combat ability during her Ultimate, and adjusted Skill 1 to focus more on slowing enemies and forcing them to reposition in the late game. We also improved the clarity and trigger logic of some of her skills.\n\n: Skill 1 Nerf\n• Optimized the sphere's visual effects and collision detection frequency, making it easier for both allies and enemies to tell whether Skill 1 will hit them.\n• Physical Attack Bonus (Base Damage): 90% → 20%; Physical Attack Bonus (Sustained Damage): 20% → 10%\n\n: Skill 2 Buff\n• Now detects nearby enemy heroes throughout the dash. If no enemy heroes are detected, it detects creeps and minions at the end of the dash.\n\n: Ultimate Buff\n• Base Damage per Lightwheel: 40 → 50\n• Movement Speed Boost during Ultimate: 20% → 30%\n\nKaja Buff\n: Adjus"
+},
+{
+"title": "III. Battlefield Adjustments",
+"body": ""
+},
+{
+"title": "IV. System Adjustments",
+"body": ""
+},
+{
+"title": "V. Game Modes/Mode Adjustments",
+"body": ""
+}
+]
+},
+{
 "version": "2.2.16",
 "title": "Patch Notes 2.2.16",
 "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16",
@@ -93,16 +187,19 @@
 "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88",
 "date": "17 June 2026",
 "highlights": [
-"New Hero: Fallen Scarlet - Hirara, a geisha ninja from the Scarlet Shadow, armed with dual fans and adorned in crimson maple and the meisen. In her twisted mind, death is the ultimate salvation.",
+"New Hero: Fallen Scarlet - Hirara",
+"Hero Adjustments for 15+ heroes, including reworks of Saber, Argus, and Marcel",
+"Battlefield Adjustments: Roaming Blessing and Berserker's Fury revamps, Jungle changes",
+"S41 Ranked Season begins",
 "Buffed: Saber, Ruby, Argus, Hanzo, Yin.",
 "Adjusted: Marcel."
 ],
-"intro": ": This page contains patch notes released on the Official Server.\n\nAn update for Mobile Legends: Bang Bang has been released on the Original Server for the month of June, year 2026. This includes the new hero Hirara, along with adjustments, battlefield changes, and in-game events.\n\nThe update was released on 17 June 2026, 00:00 server time.",
+"intro": ": This page contains patch notes released on the Official Server.\n\nAn update for Mobile Legends: Bang Bang has been released on the Original Server for the month of June, year 2026. This includes the new hero Hirara, along with hero adjustments, battlefield changes, equipment adjustments and the start of Season 41.\n\nThe update was released on 17 June 2026, 00:00 server time.",
 "designers": "In this patch, we've boosted most traditional Roaming heroes (including Tanks and backline Supports) to help them perform better in the new season. We've also adjusted the early-game pacing in the jungle. Junglers on the leading team now have more flexible farming routes, while Junglers who are behind have more room to maneuver when their jungle is invaded.",
 "changes": {
-"buff": 65,
-"nerf": 20,
-"adjust": 16
+"buff": 102,
+"nerf": 38,
+"adjust": 24
 },
 "sections": [
 {
@@ -115,15 +212,27 @@
 },
 {
 "title": "II. Hero Adjustments",
-"body": "Heroes with major changes in this patch: Argus Buff, Saber Buff, Ruby Buff, and Hanzo Buff\n\n: The following uses Buff Nerf Adjust to indicate Buff, Nerf, and Adjustment.\n\nSaber Buff\n: Saber relied too much on a single burst of damage and lacked sustained damage capabilities. Therefore, we've made adjustments to provide sustained damage options before and after casting his Ultimate. We have also adjusted Saber's base attributes and damage bonuses to allow him to build Fighter equipment.\n\n:  Buff\n• Base HP: 2440 → 2500\n• HP Growth: 180 → 195\n• Physical Defense Growth: 4.1 → 4.5\n\n: Orbiting Swords Adjust\n• Orbiting Sword Damage: 75-105 (+ 30% Extra Physical Attack) → 75-125 (+ 25% Extra Physical Attack)\n• Extra Damage: 210-260 (+ 60% Extra Physical Attack) → 200-300 (+ 50% Extra Physical Attack)\n• Mana Cost: 80-105 → 60-85\n• Orbiting sword attack reduces Skill 2 cooldown by 1s → Reduces Skill 1 cooldown by 0.5s and Skill 2 cooldown by 1s\n• Cooldown: 9s → 10s\n• Duration: 5s → 4s\n\n: Charge Adjust\n• Mana Cost: 70-45 → 40-60\n\n: Triple Sweep Buff\n• First Two Strikes: 120-180 (+ 100% Extra Physical Attack) → 120-220 (+ 80% Extra Physical Attack)\n• The Third Strike: 240-360 (+ 200 Extra Physical Attack) → 240-440 (+ 160% Extra Physical Attack)\n\nRuby Buff\n: As a Fighter, Ruby's damage threat to enemies is too low. We want to increase her damage capability while reducing her Lifesteal to balance it. However, her Lifesteal capability when at low HP will remain intact to preserve her core identity.\n\n: Let's Dance! Adjust\n• Ruby no longer starts with the Spell Vamp.\n• Spell Vamp Ratio: 125% → 75%. Increases Lifesteal ratio by 1% for every 1% HP lost, up to 150%.\n\n: Be Good! Buff\n• Scythe Damage: 90 (+ 70%-130% Total Physical Attack) → 280-480 (+ 110% Total Physical Attack)\n• Shockwave Damage: 90 (+ 70%-130% Total Physical Attack) → 140-240 (+ 55% Total Physical Attack)\n• Optimized the skill indicator to show the two damages areas more clearly.\n\n: I'm Offended! Buff\n• Base Damage: 200-480 → 600-1200\n• Cooldown: 26-20s → 40-30s\n\nArgus Buff\n: We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighter, and enhanced his combat capability in the early-to-mid game for smoother power scaling. We've also given his Ultimate a guaranteed effect.\n\n:  Buff\n• Base Attack: 111 → 120\n• Base HP: 2450 → 2600\n• Attack Growth: 6 → 8\n• Attack Speed Growth: 1% → 1.5%\n• Extra Attack Speed Bonus: 100% → 80%\n• Base Movement Speed: 260 → 240\n\n: Warmonger Adjust\n• New Effect: Demonic Slash has a longer attack range than normal Basic Attacks and allows Argus to dash a short distance.\n• Attribute Adjustment: Malice Energy's cap is adjusted to 200.\n• Demonic Slash Damage: 180 (+ 80% Total Physical Attack) → 80 (+ 50% Total Physical Attack)\n• Demonic Slash Regen: 150 (+ 10% Total Physical Attack)  → 100 (+ 10% Total Physical Attack}\n• Demonic Slash ignores: 40% of the target's Physical Defense  → 30% of the target's Physical Defense\n• Energy Regen per Basic Attack: 10 → 25\n• Extra Energy Regen on Crit: 10  → 25\n\n: Demonic Grip Buff\n• Cooldown: 12s → 12-10s\n• New Effect: Slows enemies hit by 40% for 2s\n\n: Meteoric Sword Nerf\n• Cooldown: 10-8s → 8-6s\n• Removed Effect: No longer leaves a Cursed Trail.\n• Base Damage: 120-240 → 60-180\n• New Effect: If hitting an enemy hero, he gains 30-55% Attack Speed (scales with skill level) for the next 3s, during which he immediately restores 50 Malice Energy after casting Demonic Slash.\n• New Effect: The damage of this attack can Crit.\n\n: Eternal Evil Adjust\n• Cooldown: 60s-50s → 42s-35s\n• Removed Effect: Hitting an enemy hero enhances Warmonger.\n• New Effect: The skill will be cast automatically if Argus takes fatal damage when the skill is not or cooldown, granting 3s of Death Immunity.\n• Cooldown: 60s-50s → 42s-35s\n\nMarcel Adjust\n: We aim to reduce the negative experience of facing Marcel's excessive crowd control, while giving him more chances to showcase his individual skills or coordinate with more heroes.\n\n:  Buff\n• Base Physical Defense: 25 → 30\n• Base Magic Defense: 15 → 20\n• Base HP: 2740 → 2950\n• Physical Defense Growth: 2 → 1.5\n• Magic Defense Growth: 1 → 0.5\n• HP Growth: 200 → 160\n• Base HP Regen: 12.4 per second → 22.4 per second\n\n: Platinum Snap Adjust\n• Removed Effect: Basic Attack cannot Crit.\n• Removed Effect: Cannot benefit from extra Attack Speed → Can partially benefit from extra Attack Speed.\n• Removed Effect: Basic Attacks reduce Platinum Snap's cooldown by 1s per target.\n\n: Framed Moment Nerf\n• Removed the immobilize effect.\n• Slow Effect: 20% → 60%\n• Base Damage: 370-520 → 350-700\n• Damage Bonus: (50% Total Physical Attack) (+ 100% Total Magic Defense) (+ 100% Total Physical Defense) → (50% Total Physical Attack) (+ 120% Total Magic Defense) (+ 120% Total Physical Defense)\n\n: Golden Hour Adjust\n• New Effect: Heroes affected by the Ultimate can be targeted.\n• New Effect: Damage of the frozen projectiles is reduced by 50% after a delay.\n• Area Duration: 3s → 2s\n\nHanzo Buff\n: As a single-target burst jungling Assassin, we've enhanced his early-to-mid game damage and improved his ability to contest the Turtle and Lord, while slightly weakening other aspects to keep him balanced.\n\n:  Nerf\n• Base HP 2594 → 2440\n• Attack Speed Growth: 2% → 1%\n\n: Forbidden Ninjutsu Soul Snatch Adjust\n• New Effect: This skill can be used on the Turtle or Lord. Removed damage to units around the locked target.\n\n: Forbidden Ninjutsu Black Mist Buff\n• Initial Base Damage When Knocking Enemies Airborne: 135-210 → 405-630\n• Can now choose the landing area within a certain range.\n\n: Kinjutsu Pinnacle Ninja Buff\n• Cooldown: 24-16s → 18-12s\n• New Effect: If Hanekage is killed, the Ultimate's cooldown is doubled.\n\nYin Buff\n: We're optimizing Yin's Ultimate experience by enhancing interaction within his domain and shifting Lieh's combat style to feel more like a fighter.\n\n: Frenzy Strike Buff\n• Removed Effect: The first half of the attacks will automatically lock onto nearby enemies.\n• "
+"body": "Heroes with major changes in this patch:\nSaber Buff, Ruby Buff, Argus Buff, Hanzo Buff, Yin Buff, and Marcel Adjust\n\n: The following uses Buff Nerf Adjust to indicate Buff, Nerf, and Adjustment.\n\nSaber Buff\n: Saber relied too much on a single burst of damage and lacked sustained damage capabilities. Therefore, we've made adjustments to provide sustained damage options before and after casting his Ultimate. We have also adjusted Saber's base attributes and damage bonuses to allow him to build Fighter equipment.\n\n:  Buff\n• Base HP: 2440 → 2500\n• HP Growth: 180 → 195\n• Physical Defense Growth: 4.1 → 4.5\n\n: Orbiting Swords Adjust\n• Orbiting Sword Damage: 75-105 (+ 30% Extra Physical Attack) → 75-125 (+ 25% Extra Physical Attack)\n• Extra Damage: 210-260 (+ 60% Extra Physical Attack) → 200-300 (+ 50% Extra Physical Attack)\n• Mana Cost: 80-105 → 60-85\n• Orbiting sword attack reduces Skill 2 cooldown by 1s → Reduces Skill 1 cooldown by 0.5s and Skill 2 cooldown by 1s\n• Cooldown: 9s → 10s\n• Duration: 5s → 4s\n\n: Charge Adjust\n• Mana Cost: 70-45 → 40-60\n\n: Triple Sweep Buff\n• First Two Strikes: 120-180 (+ 100% Extra Physical Attack) → 120-220 (+ 80% Extra Physical Attack)\n• The Third Strike: 240-360 (+ 200% Extra Physical Attack) → 240-440 (+ 160% Extra Physical Attack)\n\nRuby Buff\n: As a Fighter, Ruby's damage threat to enemies is too low. We want to increase her damage capability while reducing her Lifesteal to balance it. However, her Lifesteal capability when at low HP will remain intact to preserve her core identity.\n\n: Let's Dance! Adjust\n• Ruby no longer starts with the Spell Vamp.\n• Spell Vamp Ratio: 125% → 75%. Increases Lifesteal ratio by 1% for every 1% HP lost, up to 150%.\n\n: Be Good! Buff\n• Scythe Damage: 90 (+ 70%-130% Total Physical Attack) → 280-480 (+ 110% Total Physical Attack)\n• Shockwave Damage: 90 (+ 70%-130% Total Physical Attack) → 140-240 (+ 55% Total Physical Attack)\n• Optimized the skill indicator to show the two damages areas more clearly.\n\n: I'm Offended! Buff\n• Base Damage: 200-480 → 600-1200\n• Cooldown: 26-20s → 40-30s\n\nArgus Buff\n: We've adjusted Argus' attributes from being Assassin-leaning to more of a Fighter, and enhanced his combat capability in the early-to-mid game for smoother power scaling. We've also given his Ultimate a guaranteed effect.\n\n:  Buff\n• Base Attack: 111 → 120\n• Base HP: 2450 → 2600\n• Attack Growth: 6 → 8\n• Attack Speed Growth: 1% → 1.5%\n• Extra Attack Speed Bonus: 100% → 80%\n• Base Movement Speed: 260 → 240\n\n: Warmonger Adjust\n• New Effect: Demonic Slash has a longer attack range than normal Basic Attacks and allows Argus to dash a short distance.\n• Attribute Adjustment: Malice Energy's cap is adjusted to 200.\n• Demonic Slash Damage: 180 (+ 80% Total Physical Attack) → 80 (+ 50% Total Physical Attack)\n• Demonic Slash Regen: 150 (+ 10% Total Physical Attack)  → 100 (+ 10% Total Physical Attack)\n• Demonic Slash ignores: 40% of the target's Physical Defense  → 30% of the target's Physical Defense\n• Energy Regen per Basic Attack: 10 → 25\n• Extra Energy Regen on Crit: 10  → 25\n\n: Demonic Grip Buff\n• Cooldown: 12s → 12-10s\n• New Effect: Slows enemies hit by 40% for 2s\n\n: Meteoric Sword Nerf\n• Cooldown: 10-8s → 8-6s\n• Removed Effect: No longer leaves a Cursed Trail.\n• Base Damage: 120-240 → 60-180\n• New Effect: If hitting an enemy hero, he gains 30-55% Attack Speed (scales with skill level) for the next 3s, during which he immediately restores 50 Malice Energy after casting Demonic Slash.\n• New Effect: The damage of this attack can Crit.\n\n: Eternal Evil Adjust\n• Cooldown: 60s-50s → 42s-35s\n• Removed Effect: Hitting an enemy hero enhances Warmonger.\n• New Effect: The skill will be cast automatically if Argus takes fatal damage when the skill is not on cooldown, granting 3s of Death Immunity.\n\nMarcel Adjust\n: We aim to reduce the negative experience of facing Marcel's excessive crowd control, while giving him more chances to showcase his individual skills or coordinate with more heroes.\n\n:  Buff\n• Base Physical Defense: 25 → 30\n• Base Magic Defense: 15 → 20\n• Base HP: 2740 → 2950\n• Physical Defense Growth: 2 → 1.5\n• Magic Defense Growth: 1 → 0.5\n• HP Growth: 200 → 160\n• Base HP Regen: 12.4 per second → 22.4 per second\n\n: Platinum Snap Adjust\n• Removed Effect: Basic Attack cannot Crit.\n• Removed Effect: Cannot benefit from extra Attack Speed → Can partially benefit from extra Attack Speed.\n• Removed Effect: Basic Attacks reduce Platinum Snap's cooldown by 1s per target.\n\n: Framed Moment Nerf\n• Removed the immobilize effect.\n• Slow Effect: 20% → 60%\n• Base Damage: 370-520 → 350-700\n• Damage Bonus: (50% Total Physical Attack) (+ 100% Total Magic Defense) (+ 100% Total Physical Defense) → (50% Total Physical Attack) (+ 120% Total Magic Defense) (+ 120% Total Physical Defense)\n\n: Golden Hour Adjust\n• New Effect: Heroes affected by the Ultimate can be targeted.\n• New Effect: Damage of the frozen projectiles is reduced by 50% after a delay.\n• Area Duration: 3s → 2s\n\nHanzo Buff\n: As a single-target burst jungling Assassin, we've enhanced his early-to-mid game damage and improved his ability to contest the Turtle and Lord, while slightly weakening other aspects to keep him balanced.\n\n:  Nerf\n• Base HP 2594 → 2440\n• Attack Speed Growth: 2% → 1%\n\n: Forbidden Ninjutsu Soul Snatch Adjust\n• New Effect: This skill can be used on the Turtle or Lord. Removed damage to units around the locked target.\n\n: Forbidden Ninjutsu Black Mist Buff\n• Initial Base Damage When Knocking Enemies Airborne: 135-210 → 405-630\n• Can now choose the landing area within a certain range.\n\n: Kinjutsu Pinnacle Ninja Buff\n• Cooldown: 24-16s → 18-12s\n• New Effect: If Hanekage is killed, the Ultimate's cooldown is doubled.\n\nYin Buff\n: We're optimizing Yin's Ultimate experience by enhancing interaction within his domain and shifting Lieh's combat style to feel more like a fighter.\n\n: Frenzy Strike Buff\n• Removed Effect: The first half of the attacks will automatically lock onto nearby enemies.\n• Cool"
 },
 {
-"title": "Battlefield Adjustment",
+"title": "III. Battlefield Adjustments",
+"body": ""
+},
+{
+"title": "IV. System Adjustments",
+"body": ""
+},
+{
+"title": "V. Game Modes/Mode Adjustments",
+"body": ""
+},
+{
+"title": "VI. Other",
 "body": "-"
 },
 {
-"title": "Skill Wheel Aiming Optimizations",
-"body": "Category:Patch Notes"
+"title": "VII. Bug Fixes",
+"body": "-"
 }
 ]
 },
@@ -177,111 +286,6 @@
 {
 "title": "VII. Bug Fixes",
 "body": "-\n―Mobile Legends: Bang Bang"
-}
-]
-},
-{
-"version": "2.1.61",
-"title": "Patch Notes 2.1.61",
-"link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61",
-"date": "11 March 2026",
-"highlights": [
-"New Hero: Soul Photographer - Marcel, an elegant, mysterious, and bizarre artist whose split soul has fused with his camera.",
-"Buffed: Aurora, Eudora, Gord, Hilda, Kagura, Luo Yi +1.",
-"Nerfed: Freya, Gloo, Ixia.",
-"Adjusted: Cecilion, Chang'e, Claude, Cyclops, Faramis, Kadita +2."
-],
-"intro": ": This page contains patch notes released on the Official Server.\n\nAn update for Mobile Legends: Bang Bang has been released on the Original Server for the month of March, year 2026. This includes the new hero Marcel, along with adjustments, battlefield changes and in-game events.\n\nThe update was released on 11 March 2026, 00:00 server time.",
-"designers": "In this patch, we have adjusted the attributes and Mana Costs of most Mid Lane Mages to bring them closer to the average level. We have also made specific adjustments to certain strong and weak Mages. We hope to see more heroes picked in the Mid Lane.",
-"changes": {
-"buff": 63,
-"nerf": 50,
-"adjust": 46
-},
-"sections": [
-{
-"title": "From The Designers",
-"body": "In this patch, we have adjusted the attributes and Mana Costs of most Mid Lane Mages to bring them closer to the average level. We have also made specific adjustments to certain strong and weak Mages. We hope to see more heroes picked in the Mid Lane."
-},
-{
-"title": "I. New Hero",
-"body": ""
-},
-{
-"title": "II. Hero Adjustments",
-"body": ": The following uses Buff Nerf Adjust to indicate Buff, Nerf, and Adjustment.\n\nAurora Buff\n: To align with the adjustments to Mage attributes and Mana Cost, we have reduced the cooldown of Skill 2.\n\n: - Nerf\n• Physical Defense Growth: 4.1 → 4\n\n: - Nerf\n• Mana Cost: 45-70 → 60-85\n\n: - Buff\n• Cooldown: 14-11s → 12-8s\n\n: - Nerf\n• Mana Cost: 120-160 → 140-180\n\nCecilion Adjust\n: Adjusted the hero to align with Mage Attributes adjustments.\n\n: - Adjust\n• Base HP: 2335 → 2380\n• Base Physical Defense: 18 → 17\n• Physical Defense Growth: 4.1 → 4\n• Movement Speed: 255 → 250\n\nChang'e Adjust\n: Adjusted the hero to align with Mage Attributes and Mana Cost adjustments.\n\n: - Nerf\n• Base HP: 2380 → 2320\n• HP Growth: 145.5 → 145\n• Base Physical Defense: 16 → 17\n• Physical Defense Growth: 3.7 → 4\n• Movement Speed: 250 → 240\n\n: - Buff\n• Mana Cost: 70-95 → 60-85\n\n: - Buff\n• Mana Cost: 60-110 → 60 at all levels\n\n: - Buff\n• Mana Cost: 150-250 → 120-160\n\nClaude Adjust\n: Fixed some issues and adjusted the damage structure of the Ultimate.\n\n: - Adjust\n• Fixed an issue where the number of hits would be missing at certain Attack Speeds. The number of hits of the Ultimate now scales with Attack Speed.\n• Attack Effects: 50% → 40%\n\nCyclops Adjust\n: To align with the adjustments to Mage attributes and Mana Cost, we have reduced Skill 1's cooldown and damage, and adjusted Skill 2's damage scaling ratio across the early and late game.\n\n: - Adjust\n• Base HP: 2400 → 2440\n• HP Growth: 175.1 → 175\n• Physical Defense Growth: 4.2 → 4\n\n: - Buff\n• Cooldown: 8.5s → 7.5s\n• Base Damage: 275-400 → 240-400\n\n: - Adjust\n• Decay Ratio: 60%-90% of original damage → 60%-80% of original damage\n• Magic Bonus: 40% → 65%\n\nEudora Buff\n: To align with the adjustments to Mage attributes and Mana Cost, we have also reduced her skill downtime in the early and mid game.\n\n: - Adjust\n• Base HP: 2403 → 2440\n• HP Growth: 173 → 175\n• Base Physical Defense: 19 → 18\n• Physical Defense Growth: 4.2 → 4\n\n: - Buff\n• Cooldown: 7-5s → 5s at all levels\n• Mana Cost: 50-70 → 70-95\n\n: - Nerf\n• Mana Cost: 70-95 → 80-105\n\nFaramis Adjust\n: To align with the adjustments to Mage attributes and Mana Costs, we've adjusted the Ultimate's early and late game cooldown.\n\n: - Buff\n• Base HP: 2422 → 2500\n• HP Growth: 181 → 185\n• Physical Defense Growth: 4.2 → 4.5\n• Movement Speed: 245 → 240\n\n: - Nerf\n• Mana Cost: 70-120 → 85-135\n\n: - Nerf\n• Mana Cost: 45-70 → 60-90\n\n: - Adjust\n• Cooldown: 80s at all levels → 90-70s\n\nFreya Nerf\n: Freya's HP Regen in the early to mid game was a bit too high, so we have reduced the HP Regen during her Ultimate.\n\n: - Nerf\n• Base HP Regen per Basic Attack: 60-120 → 40-80\n\nGloo Nerf\n: Gloo was exceptionally durable given his high damage, making him frustrating to play against.\n\n: - Nerf\n• Damage Reduction per Stack: 4% → 3%\n\nGord Buff\n: To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and reduced the cooldown of Skill 1.\n\n: - Buff\n• Base HP: 2357 → 2380\n• HP Growth: 142.5 → 145\n• Base Physical Defense: 13 → 17\n• Movement Speed: 240 → 250\n\n: - Buff\n• Damage: 140 (+ 60% Total Magic Power) → 140 +(8* Hero Level) (+ 40% Total Magic Power)\n\n: - Buff\n• Damage: 270-495 (+ Total 80% Magic Power) → 225-425 (+ 65% Total Magic Power)\n• Cooldown: 10 - 7.5s → 8-6s\n• Mana Cost: 90-115 → 80-110\n\n: - Nerf\n• Damage: 30-80 (+14% Total Magic Power) → 30-60 (+10% Total Magic Power)\n\nHilda Buff\n: We've optimized the visual effects of Hilda's Passive Enhanced Basic Attack for better visibility.\n\n: - Buff\n• Added visual effects to indicate when the Enhanced Basic Attack is active.\n\nIxia Nerf\n: Ixia's laning ability was too strong, so we've reduced the Base Damage of Skill 1 and reduced the HP Regen from her Passive when hitting non-hero units.\n: Further reduced the damage of Skill 1.\n\n: - Nerf\n• HP Regen Against Non-Hero Units: 20 (+150* Lifesteal)% → 10 (+150* Lifesteal)%\n\n: - Nerf\n• Damage: 75-300 (+ 80% Total Physical Attack) → 50-250 (+70% Total Physical Attack)\n\nKadita Adjust\n: Adjusted the hero to align with Mage Attributes adjustments.\n\n: - Adjust\n• Base HP: 2370 → 2440\n• HP Growth: 169.7 → 165\n• Movement Speed: 255 → 250\n\nKagura Buff\n: To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution: enhanced early-game laning and wave clearing; reduced Ultimate cooldown and damage.\n\n: - Adjust\n• Base HP: 2375 → 2380\n• HP Growth: 146.8 → 145\n• Base Physical Defense: 19 → 17\n• Physical Defense Growth: 3.9 → 4\n\n: - Buff\n• Base Damage: 315-590 → 365-590\n• Mana Cost: 50-80 → 45-70\n\n:ㅤ [Ultimate (When Holding the Umbrella)] Adjust\n\n• Base Damage: 330-470 (+105% Total Magic Power) → 250-420 (+95% Total Magic Power)\n• Cooldown: 43-33s → 36-30s\n• Mana Cost: 85-115 → 60-90\n\n:ㅤㅤ [Ultimate (Without Umbrella)] Adjust\n• Base Damage: 290-390 (+70% Total Magic Power) → 235-355 (+60% Total Magic Power)\n• Extra Damage: 550-800 (+170% Total Magic Power) → 480-720 (+155% Total Magic Power)\n• Cooldown: 43-33s → 36-30s\n• Mana Cost: 85-115 → 60-90\n\nKimmy Adjust\n: Adjusted the hero to align with Mage Attributes adjustments.\n\n: - Adjust\n• Base HP: 2450 → 2380\n• HP Growth: 117.5 → 145\n• Base Physical Defense: 22 → 17\n• Physical Defense Growth: 4.3 → 4\n\nLunox Adjust\n: Adjusted the hero to align with Mage Attributes adjustments.\n\n: - Adjust\n• Base HP: 2621 → 2440\n• HP Growth: 151 → 165\n• Base Physical Defense: 15 → 18\n• Physical Defense Growth: 3.6 → 4\n\nLuo Yi Buff\n: To align with the adjustments to Mage attributes and Mana Cost, we have adjusted the damage distribution and increased Skill 1 damage to improve wave clearing.\n\n: - Nerf\n• Base HP: 2480 → 2440\n• HP Growth: 195 → 175\n• Base Physical Defense: 20 → 18\n• Physical Defense Growth: 4.3 → 4\n\n: - Nerf\n• Base Damage: 365 (+ 20* Hero Level) → 300 (+ 25* Hero Level)\n\n: - Buff\n• Base Damage: 210-510 → 285-510\n• Mana Cost: 50-90 → 50-80\n\n: - Buff\n• Mana Cost: 120-170 → 75-100\n• Cooldown: 12s at all levels → 12-10s\n\nLylia Buff\n: Adjusted the hero to "
-},
-{
-"title": "III. Battlefield Adjustments",
-"body": ""
-},
-{
-"title": "IV. System Adjustments",
-"body": ""
-},
-{
-"title": "V. Mode Adjustments",
-"body": ": Mayhem Mode Returns\n: [Available Time]\n• To meet the passionate expectations of our players, [Mayhem] mode will return for a limited time with some new heroes!\n• Available: 03/27/2026 - 04/22/2026\n\n: [Guide]\n• In [Mayhem] mode, players can freely choose their favorite heroes from owned heroes, mode-specific free heroes, and heroes unlocked by Trial Cards.\n• Heroes will receive tailored super skill enhancements. Heroes start at Lv.4 with faster Gold gain and reduced Arrival cooldown. Let the mayhem begin!\n\n: [New Heroes]\n• New available heroes: Freya, Eudora, Granger, Alpha, Layla, Yu Zhong, Cici, Leomord, Belerick, Badang, X.Borg, Nolan, Zetian, Obsidia, and Sora."
-},
-{
-"title": "VI. Event Adjustment",
-"body": "-"
-},
-{
-"title": "VII. Bug Fixes",
-"body": "-"
-}
-]
-},
-{
-"version": "2.1.47",
-"title": "Patch Notes 2.1.47",
-"link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47",
-"date": "8 January 2026",
-"highlights": [
-"Revamp Hero: Lightning Weaver - Eudora, Dean of the Ulturia School of the Magic Academy, Light Elf.",
-"Buffed: Floryn, Hanzo, Lukas, Miya, Suyou.",
-"Nerfed: Aamon, Leomord, Sora, Yu Zhong."
-],
-"intro": ": This page contains patch notes released on the Official Server.\n\nAn update for Mobile Legends: Bang Bang has been released on the Original Server for the month of January, year 2026. This includes the revamp hero Eudora, along with adjustments, battlefield changes and in-game events.\n\nThe update was released on 28 January 2026, 00:00 server time.",
-"designers": "In this patch, we have adjusted some heroes based on their performance in the M7 and the new season's Ranked matches. As the M Championship has just concluded, more hero adjustments will undergo testing on the Advanced Server and be released in the next patch. Good luck ranking up on the battlefield!",
-"changes": {
-"buff": 13,
-"nerf": 11,
-"adjust": 1
-},
-"sections": [
-{
-"title": "From The Designers",
-"body": "In this patch, we have adjusted some heroes based on their performance in the M7 and the new season's Ranked matches. As the M Championship has just concluded, more hero adjustments will undergo testing on the Advanced Server and be released in the next patch. Good luck ranking up on the battlefield!"
-},
-{
-"title": "I. New Hero",
-"body": ""
-},
-{
-"title": "II. Hero Adjustments",
-"body": ": The following uses Buff Nerf Adjust to indicate Buff, Nerf, and Adjustment.\n\nAamon Nerf\n: Fixed some issues and reduced his damage against high-HP targets.\n\n: - Nerf\n• Removed the damage reduction effect when multiple shards hit the same target.\n• Fixed an issue where the actual damage and shard count of Aamon's Ultimate did not match the displayed values.\n• Minimum Damage Per Shard: 45-55 (+12% Total Magic Power) → 35-45 (+10% Total Magic Power)\n• Maximum Damage Per Shard: 75-90 (+20% Total Magic Power) → 70-90 (+20% Total Magic Power)\n\nFloryn Buff\n: Increased the bonus that Equipment [Flower of Hope] grants to teammates.\n\n: - Buff\n• Flower of Hope: +5% Adaptive Attack → +8% Adaptive Attack\n• Flower of Hope Damage: 60 (+ 30% Total Physical Attack) (+ 30% Total Magic Power) → 100 (+ 40% Total Physical Attack) (+ 30% Total Magic Power)\n\nHanzo Buff\n: To enable Hanzo to attack the Turtle and Lord with his Ultimate, we've improved his Ultimate's sustainability in the mid-to-late game. New Energy Regen Mechanic in Hanekage Form: He gains a small amount of Energy when attacking a hero, the Turtle, or the Lord.\n: We have also increased the Max Energy of Hanzo's Ultimate by 10 times, and proportionally increased his current Energy consumption and Energy Regen.\n\n: - Buff\n• Basic Attacks against heroes grant 15 Energy. Basic Attacks against the Turtle and Lord grant 45 Energy. Hitting multiple units with a Basic Attack only grants Energy once.\n• Cooldown: 24-12s → 24-16s\n\nLeomord Nerf\n: We're glad to see Leomord riding into battle again. But his early-game jungle control was too difficult to counter. Therefore, we've reduced Skill 1's extra damage against creeps.\n\n: - Nerf\n• Extra Damage Against Creeps: 200% → 160%\n\nLukas Buff\n: Lukas's strength has improved significantly since the last buff, but his laning ability is still slightly weak, especially his HP Regen.\n\n: - Buff\n• Effect Adjustment: Recover 8% Max HP when hitting a hero → Recover 5% Max HP when hitting a hero or minion\n\nMiya Buff\n: Further increased Miya's survivability.\n\n: - Buff\n• Cooldown: 46-26s → 30-20s\n\nSora Nerf\n: Sora's Crowd Control should be decisive and used at key moments, while his entry capabilities should be frequent and fatal. Therefore, we've adjusted the cooldown of his Ultimate in different forms.\n\n: - Nerf\n• Torrent Form's Cooldown: 24-16s → 32-24s\n\nSuyou Buff\n: Improved the hero's skill casting flexibility in the mid to late game.\n\n: - Buff\n• Cooldown: 8s → 8.5-7s\n\n: - Buff\n• Cooldown: 8s → 8.5-7s\n\n: - Buff\n• Cooldown: 8s → 8.5-7s\n\nYu Zhong Nerf\n: Slightly reduced his dominance in the early to mid game.\n\n: - Nerf\n• Base Damage per Sha Residue Stack: 30 → 20"
-},
-{
-"title": "III. Battlefield Adjustments",
-"body": ""
-},
-{
-"title": "IV. System Adjustments",
-"body": "-"
-},
-{
-"title": "V. Mode Adjustment",
-"body": ""
-},
-{
-"title": "VI. Event Adjustment",
-"body": "-"
-},
-{
-"title": "VII. Bug Fixes",
-"body": "Atlas\n: Fixed the abnormal Movement Speed Bonus gained by Atlas when casting Skill 2 in the Base."
 }
 ]
 }

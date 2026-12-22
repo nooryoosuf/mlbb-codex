@@ -10,6 +10,7 @@ Usage:
 
 Data: Mobile Legends Wiki (Fandom), CC BY-SA.
 """
+import datetime
 import html
 import json
 import os
@@ -172,7 +173,14 @@ def main() -> None:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
 
     index = json.load(open(os.path.join(ROOT, "src", "data", "patches.json"), encoding="utf-8"))
-    newest = index[:limit]
+    # Only original-server patches that have a Mobile Legends Wiki page.
+    eligible = [
+        entry
+        for entry in index
+        if "mobilelegends.fandom.com" in (entry.get("link") or "")
+        and "advanced server" not in (entry.get("title") or "").lower()
+    ]
+    newest = eligible[:limit]
     hero_names = {
         hero["name"].lower()
         for hero in json.load(open(os.path.join(ROOT, "src", "data", "heroes.json"), encoding="utf-8"))
@@ -190,6 +198,12 @@ def main() -> None:
 
         fields = infobox_fields(wikitext)
         date = clean(fields.get("release_date", "")) or None
+        if (not date or not re.match(r"^\d{1,2}\s+\w+\s+\d{4}$", date)) and entry.get("date"):
+            try:
+                parsed = datetime.date.fromisoformat(entry["date"])
+                date = f"{parsed.day} {parsed.strftime('%B %Y')}"
+            except ValueError:
+                date = entry["date"]
         whats_new_raw = fields.get("what's_new", "")
         highlights = [
             re.sub(r"^[#*\s]+", "", clean(line)).strip(" •")

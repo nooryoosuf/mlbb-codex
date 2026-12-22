@@ -1,63 +1,285 @@
 [
  {
+  "version": "2.2.38",
+  "title": "Patch Notes 2.2.38",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.38",
+  "date": "2026-12-16"
+ },
+ {
+  "version": "2.2.32",
+  "title": "Patch Notes 2.2.32 (Advanced Server)",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.32_(Advanced_Server)",
+  "date": "2026-11-29"
+ },
+ {
+  "version": "2.2.30",
+  "title": "Patch Notes 2.2.30 (Advanced Server)",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.30_(Advanced_Server)",
+  "date": "2026-11-29"
+ },
+ {
+  "version": "2.2.23a",
+  "title": "Patch 2.2.23a",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.2.23a",
+  "date": "2026-12-02"
+ },
+ {
+  "version": "2.2.23",
+  "title": "Patch Notes 2.2.23",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23",
+  "date": "2026-11-11"
+ },
+ {
+  "version": "2.2.16a",
+  "title": "Patch 2.2.16a",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.2.16a",
+  "date": "2026-10-14"
+ },
+ {
   "version": "2.2.16",
   "title": "Patch Notes 2.2.16",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16",
-  "date": null
+  "date": "2026-09-16"
+ },
+ {
+  "version": "2.1.95a",
+  "title": "Patch 2.1.95a",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.95a",
+  "date": "2026-08-26"
+ },
+ {
+  "version": "2.1.95",
+  "title": "Patch 2.1.95",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.95",
+  "date": "2026-08-04"
  },
  {
   "version": "2.1.90",
   "title": "Patch Notes 2.1.90",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.90",
-  "date": null
+  "date": "2026-07-02"
  },
  {
   "version": "2.1.88",
   "title": "Patch Notes 2.1.88",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88",
-  "date": null
+  "date": "2026-06-17"
+ },
+ {
+  "version": "2.1.67a",
+  "title": "Patch 2.1.67a",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.67a",
+  "date": "2026-05-13"
  },
  {
   "version": "2.1.67",
   "title": "Patch Notes 2.1.67",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67",
-  "date": null
+  "date": "2026-04-22"
  },
  {
   "version": "2.1.61",
   "title": "Patch Notes 2.1.61",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61",
-  "date": null
+  "date": "2026-03-11"
  },
  {
   "version": "2.1.47",
   "title": "Patch Notes 2.1.47",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47",
-  "date": null
+  "date": "2026-01-28"
+ },
+ {
+  "version": "2.1.40a",
+  "title": "Patch 2.1.40a",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.40a",
+  "date": "2025-12-31"
  },
  {
   "version": "2.1.40",
   "title": "Patch Notes 2.1.40",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40",
-  "date": null
+  "date": "2025-12-18"
+ },
+ {
+  "version": "2.1.30a",
+  "title": "Patch 2.1.30a",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.30a",
+  "date": "2025-11-27"
+ },
+ {
+  "version": "2.1.30",
+  "title": "Patch 2.1.30",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.30",
+  "date": "2025-11-04"
+ },
+ {
+  "version": "2.1.18b",
+  "title": "Patch 2.1.18b",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.18b",
+  "date": "2025-10-24"
+ },
+ {
+  "version": "2.1.18a",
+  "title": "Patch 2.1.18a",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.18a",
+  "date": "2025-09-29"
+ },
+ {
+  "version": "2.1.18",
+  "title": "Patch 2.1.18",
+  "link": "https://liquipedia.net/mobilelegends/Patch_2.1.18",
+  "date": "2025-09-17"
+ },
+ {
+  "version": "1.9.99a",
+  "title": "Patch 1.9.99a",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.99a",
+  "date": "2025-08-26"
+ },
+ {
+  "version": "1.9.99",
+  "title": "Patch 1.9.99",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.99",
+  "date": "2025-08-05"
+ },
+ {
+  "version": "1.9.91",
+  "title": "Patch 1.9.91",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.91",
+  "date": "2025-07-02"
+ },
+ {
+  "version": "1.9.90",
+  "title": "Patch 1.9.90",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.90",
+  "date": "2025-06-18"
+ },
+ {
+  "version": "1.9.64c",
+  "title": "Patch 1.9.64C",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.64C",
+  "date": "2025-05-14"
+ },
+ {
+  "version": "1.9.64b",
+  "title": "Patch 1.9.64B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.64B",
+  "date": "2025-04-22"
+ },
+ {
+  "version": "1.9.64",
+  "title": "Patch 1.9.64",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.64",
+  "date": "2025-03-18"
  },
  {
   "version": "1.9.47",
-  "title": "Patch Notes/1.9.47",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes%2F1.9.47",
-  "date": null
+  "title": "Patch Notes 1.9.47",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.47",
+  "date": "2025-02-17"
+ },
+ {
+  "version": "1.9.42e",
+  "title": "Patch 1.9.42E",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.42E",
+  "date": "2025-02-13"
+ },
+ {
+  "version": "1.9.42d",
+  "title": "Patch 1.9.42D",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.42D",
+  "date": "2025-02-07"
+ },
+ {
+  "version": "1.9.42c",
+  "title": "Patch 1.9.42C",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.42C",
+  "date": "2025-02-01"
+ },
+ {
+  "version": "1.9.42b",
+  "title": "Patch 1.9.42B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.42B",
+  "date": "2025-01-01"
+ },
+ {
+  "version": "1.9.42",
+  "title": "Patch Notes 1.9.42",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42",
+  "date": "2024-12-18"
+ },
+ {
+  "version": "1.9.20e",
+  "title": "Patch 1.9.20E",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.20E",
+  "date": "2024-11-12"
+ },
+ {
+  "version": "1.9.20d",
+  "title": "Patch 1.9.20D",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.20D",
+  "date": "2024-11-05"
+ },
+ {
+  "version": "1.9.20c",
+  "title": "Patch 1.9.20C",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.20C",
+  "date": "2024-10-10"
+ },
+ {
+  "version": "1.9.20b",
+  "title": "Patch 1.9.20B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.20B",
+  "date": "2024-09-25"
+ },
+ {
+  "version": "1.9.20",
+  "title": "Patch Notes 1.9.20",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20",
+  "date": "2024-09-18"
+ },
+ {
+  "version": "1.9.06c",
+  "title": "Patch 1.9.06C",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.06C",
+  "date": "2024-08-08"
+ },
+ {
+  "version": "1.9.06b",
+  "title": "Patch 1.9.06B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.9.06B",
+  "date": "2024-08-05"
+ },
+ {
+  "version": "1.9.06",
+  "title": "Patch Notes 1.9.06",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.06",
+  "date": "2024-07-31"
+ },
+ {
+  "version": "1.8.92c",
+  "title": "Patch Notes 1.8.92C",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92C",
+  "date": "2024-07-22"
+ },
+ {
+  "version": "1.8.92b",
+  "title": "Patch Notes 1.8.92B",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92B",
+  "date": "2024-06-26"
  },
  {
   "version": "1.8.92",
-  "title": "Patch Notes 1.8.92 (Advanced Server)",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92_(Advanced_Server)",
-  "date": null
+  "title": "Patch Notes 1.8.92",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92",
+  "date": "2024-06-19"
  },
  {
   "version": "1.8.90",
   "title": "Patch Notes 1.8.90 (Advanced Server)",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.90_(Advanced_Server)",
-  "date": null
+  "date": "2024-06-15"
  },
  {
   "version": "1.8.88",
@@ -85,15 +307,27 @@
  },
  {
   "version": "1.8.80",
-  "title": "Patch Notes 1.8.80 (Advanced Server)",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.80_(Advanced_Server)",
+  "title": "Patch Notes 1.8.80",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.80",
   "date": null
  },
  {
+  "version": "1.8.78c",
+  "title": "Patch 1.8.78C",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.8.78C",
+  "date": "2024-05-27"
+ },
+ {
+  "version": "1.8.78b",
+  "title": "Patch 1.8.78B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.8.78B",
+  "date": "2024-04-30"
+ },
+ {
   "version": "1.8.78",
-  "title": "Patch Notes 1.8.78 (Advanced Server)",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.78_(Advanced_Server)",
-  "date": null
+  "title": "Patch Notes 1.8.78",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.78",
+  "date": "2024-04-23"
  },
  {
   "version": "1.8.76",
@@ -126,10 +360,16 @@
   "date": null
  },
  {
+  "version": "1.8.66b",
+  "title": "Patch 1.8.66B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.8.66B",
+  "date": "2024-03-28"
+ },
+ {
   "version": "1.8.66",
-  "title": "Patch Notes/1.8.66",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes%2F1.8.66",
-  "date": null
+  "title": "Patch Notes 1.8.66",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.66",
+  "date": "2024-03-13"
  },
  {
   "version": "1.8.62",
@@ -150,16 +390,34 @@
   "date": null
  },
  {
+  "version": "1.8.56b",
+  "title": "Patch 1.8.56B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.8.56B",
+  "date": "2024-02-26"
+ },
+ {
   "version": "1.8.56",
-  "title": "Patch Notes/1.8.56",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes%2F1.8.56",
-  "date": null
+  "title": "Patch Notes 1.8.56",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.56",
+  "date": "2024-01-31"
+ },
+ {
+  "version": "1.8.47b",
+  "title": "Patch 1.8.47B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.8.47B",
+  "date": "2024-01-10"
  },
  {
   "version": "1.8.47",
-  "title": "Patch Notes/1.8.47",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes%2F1.8.47",
-  "date": null
+  "title": "Patch Notes 1.8.47",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.47",
+  "date": "2023-12-27"
+ },
+ {
+  "version": "1.8.44",
+  "title": "Patch 1.8.44",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.8.44",
+  "date": "2023-12-20"
  },
  {
   "version": "1.8.38",
@@ -180,10 +438,16 @@
   "date": null
  },
  {
+  "version": "1.8.30b",
+  "title": "Patch 1.8.30B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.8.30B",
+  "date": "2023-11-14"
+ },
+ {
   "version": "1.8.30",
-  "title": "Patch Notes/1.8.30",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes%2F1.8.30",
-  "date": null
+  "title": "Patch Notes 1.8.30",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.30",
+  "date": "2023-11-07"
  },
  {
   "version": "1.8.28",
@@ -207,13 +471,19 @@
   "version": "1.8.22",
   "title": "Patch Notes 1.8.22 (Advanced Server)",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.22_(Advanced_Server)",
-  "date": null
+  "date": "2023-10-19"
+ },
+ {
+  "version": "1.8.20b",
+  "title": "Patch 1.8.20B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.8.20B",
+  "date": "2023-10-18"
  },
  {
   "version": "1.8.20",
-  "title": "Patch Notes/1.8.20",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes%2F1.8.20",
-  "date": null
+  "title": "Patch Notes 1.8.20",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.20",
+  "date": "2023-09-19"
  },
  {
   "version": "1.8.18",
@@ -225,19 +495,55 @@
   "version": "1.8.08",
   "title": "Patch Notes 1.8.08",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.08",
-  "date": null
+  "date": "2023-08-08"
+ },
+ {
+  "version": "1.7.94",
+  "title": "Patch 1.7.94",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.94",
+  "date": "2023-06-26"
+ },
+ {
+  "version": "1.7.82b",
+  "title": "Patch 1.7.82B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.82B",
+  "date": "2023-06-04"
  },
  {
   "version": "1.7.82",
-  "title": "Patch Notes/1.7.82",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes%2F1.7.82",
-  "date": null
+  "title": "Patch Notes 1.7.82",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.7.82",
+  "date": "2023-05-16"
+ },
+ {
+  "version": "1.7.68",
+  "title": "Patch 1.7.68",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.68",
+  "date": "2023-03-22"
+ },
+ {
+  "version": "1.7.58",
+  "title": "Patch 1.7.58",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.58",
+  "date": "2023-02-14"
+ },
+ {
+  "version": "1.7.44c",
+  "title": "Patch 1.7.44C",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.44C",
+  "date": "2022-12-28"
+ },
+ {
+  "version": "1.7.44b",
+  "title": "Patch 1.7.44B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.44B",
+  "date": "2022-12-23"
  },
  {
   "version": "1.7.44",
   "title": "Patch Notes 1.7.44",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.7.44",
-  "date": null
+  "date": "2022-12-20"
  },
  {
   "version": "1.7.40",
@@ -246,16 +552,58 @@
   "date": null
  },
  {
+  "version": "1.7.32c",
+  "title": "Patch 1.7.32C",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.32C",
+  "date": "2022-11-30"
+ },
+ {
+  "version": "1.7.32b",
+  "title": "Patch 1.7.32B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.32B",
+  "date": "2022-11-11"
+ },
+ {
   "version": "1.7.32",
   "title": "Patch Notes 1.7.32",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.7.32",
-  "date": null
+  "date": "2022-11-07"
+ },
+ {
+  "version": "1.7.20b",
+  "title": "Patch 1.7.20B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.20B",
+  "date": "2022-10-24"
+ },
+ {
+  "version": "1.7.20",
+  "title": "Patch 1.7.20",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.20",
+  "date": "2022-09-20"
+ },
+ {
+  "version": "1.7.08",
+  "title": "Patch 1.7.08",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.7.08",
+  "date": "2022-08-09"
+ },
+ {
+  "version": "1.6.94b",
+  "title": "Patch 1.6.94B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.6.94B",
+  "date": "2022-07-12"
+ },
+ {
+  "version": "1.6.94",
+  "title": "Patch 1.6.94",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.6.94",
+  "date": "2022-06-28"
  },
  {
   "version": "1.6.84",
   "title": "Patch Notes 1.6.84",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.84",
-  "date": null
+  "date": "2022-05-23"
  },
  {
   "version": "1.6.78",
@@ -279,7 +627,7 @@
   "version": "1.6.72",
   "title": "Patch Notes 1.6.72",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.72",
-  "date": null
+  "date": "2022-04-11"
  },
  {
   "version": "1.6.70",
@@ -294,10 +642,16 @@
   "date": null
  },
  {
+  "version": "1.6.66b",
+  "title": "Patch 1.6.66B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.6.66B",
+  "date": "2022-03-29"
+ },
+ {
   "version": "1.6.66",
-  "title": "Patch Notes/1.6.66",
-  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes%2F1.6.66",
-  "date": null
+  "title": "Patch Notes 1.6.66",
+  "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.66",
+  "date": "2022-03-21"
  },
  {
   "version": "1.6.64",
@@ -321,7 +675,7 @@
   "version": "1.6.58",
   "title": "Patch Notes 1.6.58",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.58",
-  "date": null
+  "date": "2022-02-21"
  },
  {
   "version": "1.6.56",
@@ -342,10 +696,16 @@
   "date": null
  },
  {
+  "version": "1.6.50b",
+  "title": "Patch 1.6.50B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.6.50B",
+  "date": "2022-01-27"
+ },
+ {
   "version": "1.6.50",
   "title": "Patch Notes 1.6.50",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.50",
-  "date": null
+  "date": "2022-01-17"
  },
  {
   "version": "1.6.48",
@@ -369,7 +729,7 @@
   "version": "1.6.42",
   "title": "Patch Notes 1.6.42",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.42",
-  "date": null
+  "date": "2021-12-21"
  },
  {
   "version": "1.6.40",
@@ -381,67 +741,91 @@
   "version": "1.6.34",
   "title": "Patch Notes 1.6.34",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.34",
-  "date": null
+  "date": "2021-11-25"
+ },
+ {
+  "version": "1.6.26b",
+  "title": "Patch 1.6.26B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.6.26B",
+  "date": "2021-11-01"
  },
  {
   "version": "1.6.26",
   "title": "Patch Notes 1.6.26",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.26",
-  "date": null
+  "date": "2021-10-26"
+ },
+ {
+  "version": "1.6.18b",
+  "title": "Patch 1.6.18B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.6.18B",
+  "date": "2021-09-27"
  },
  {
   "version": "1.6.18",
   "title": "Patch Notes 1.6.18",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.18",
-  "date": null
+  "date": "2021-09-21"
  },
  {
   "version": "1.6.10",
   "title": "Patch Notes 1.6.10",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.6.10",
-  "date": null
+  "date": "2021-08-23"
  },
  {
   "version": "1.5.96",
   "title": "Patch Notes 1.5.96",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.96",
-  "date": null
+  "date": "2021-07-19"
+ },
+ {
+  "version": "1.5.88b",
+  "title": "Patch 1.5.88B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.5.88B",
+  "date": "2021-07-09"
  },
  {
   "version": "1.5.88",
   "title": "Patch Notes 1.5.88",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.88",
-  "date": null
+  "date": "2021-06-14"
  },
  {
   "version": "1.5.78",
   "title": "Patch Notes 1.5.78",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.78",
-  "date": null
+  "date": "2021-05-10"
  },
  {
   "version": "1.5.70",
   "title": "Patch Notes 1.5.70",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.70",
-  "date": null
+  "date": "2021-04-12"
+ },
+ {
+  "version": "1.5.62b",
+  "title": "Patch 1.5.62B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.5.62B",
+  "date": "2021-03-24"
  },
  {
   "version": "1.5.62",
   "title": "Patch Notes 1.5.62",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.62",
-  "date": null
+  "date": "2021-03-15"
  },
  {
   "version": "1.5.52",
   "title": "Patch Notes 1.5.52",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.52",
-  "date": null
+  "date": "2021-02-01"
  },
  {
   "version": "1.5.46",
   "title": "Patch Notes 1.5.46",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.46",
-  "date": null
+  "date": "2021-01-12"
  },
  {
   "version": "1.5.44",
@@ -462,10 +846,16 @@
   "date": null
  },
  {
+  "version": "1.5.38b",
+  "title": "Patch 1.5.38B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.5.38B",
+  "date": "2021-01-04"
+ },
+ {
   "version": "1.5.38",
   "title": "Patch Notes 1.5.38",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.38",
-  "date": null
+  "date": "2020-12-15"
  },
  {
   "version": "1.5.36",
@@ -483,7 +873,7 @@
   "version": "1.5.32",
   "title": "Patch Notes 1.5.32",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.32",
-  "date": null
+  "date": "2020-11-24"
  },
  {
   "version": "1.5.30",
@@ -504,10 +894,16 @@
   "date": null
  },
  {
+  "version": "1.5.24b",
+  "title": "Patch 1.5.24B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.5.24B",
+  "date": "2020-11-05"
+ },
+ {
   "version": "1.5.24",
   "title": "Patch Notes 1.5.24",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.24",
-  "date": null
+  "date": "2020-10-25"
  },
  {
   "version": "1.5.22",
@@ -528,10 +924,16 @@
   "date": null
  },
  {
+  "version": "1.5.16b",
+  "title": "Patch 1.5.16B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.5.16B",
+  "date": "2020-10-11"
+ },
+ {
   "version": "1.5.16",
   "title": "Patch Notes 1.5.16",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.16",
-  "date": null
+  "date": "2020-09-20"
  },
  {
   "version": "1.5.14",
@@ -555,7 +957,7 @@
   "version": "1.5.08",
   "title": "Patch Notes 1.5.08",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.5.08",
-  "date": null
+  "date": "2020-08-25"
  },
  {
   "version": "1.5.06",
@@ -588,10 +990,16 @@
   "date": null
  },
  {
+  "version": "1.4.94b",
+  "title": "Patch 1.4.94B",
+  "link": "https://liquipedia.net/mobilelegends/Patch_1.4.94B",
+  "date": "2020-07-30"
+ },
+ {
   "version": "1.4.94",
   "title": "Patch Notes 1.4.94",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.94",
-  "date": null
+  "date": "2020-07-14"
  },
  {
   "version": "1.4.92",
@@ -615,7 +1023,7 @@
   "version": "1.4.86",
   "title": "Patch Notes 1.4.86",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.86",
-  "date": null
+  "date": "2020-06-16"
  },
  {
   "version": "1.4.84",
@@ -645,7 +1053,7 @@
   "version": "1.4.76",
   "title": "Patch Notes 1.4.76",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.76",
-  "date": null
+  "date": "2020-05-12"
  },
  {
   "version": "1.4.74",
@@ -663,7 +1071,7 @@
   "version": "1.4.70",
   "title": "Patch Notes 1.4.70",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.70",
-  "date": null
+  "date": "2020-04-21"
  },
  {
   "version": "1.4.68",
@@ -693,7 +1101,7 @@
   "version": "1.4.60",
   "title": "Patch Notes 1.4.60",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.60",
-  "date": null
+  "date": "2020-03-18"
  },
  {
   "version": "1.4.58",
@@ -723,7 +1131,7 @@
   "version": "1.4.50",
   "title": "Patch Notes 1.4.50",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.50",
-  "date": null
+  "date": "2020-02-11"
  },
  {
   "version": "1.4.48",
@@ -741,7 +1149,7 @@
   "version": "1.4.44",
   "title": "Patch Notes 1.4.44",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.44",
-  "date": null
+  "date": "2020-01-14"
  },
  {
   "version": "1.4.42",
@@ -759,13 +1167,13 @@
   "version": "1.4.36",
   "title": "Patch Notes 1.4.36",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.36",
-  "date": null
+  "date": "2019-12-17"
  },
  {
   "version": "1.4.28",
   "title": "Patch Notes 1.4.28",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.28",
-  "date": null
+  "date": "2019-11-19"
  },
  {
   "version": "1.4.22",
@@ -777,7 +1185,7 @@
   "version": "1.4.20",
   "title": "Patch Notes 1.4.20",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.20",
-  "date": null
+  "date": "2019-10-15"
  },
  {
   "version": "1.4.18",
@@ -819,7 +1227,7 @@
   "version": "1.4.06",
   "title": "Patch Notes 1.4.06",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.4.06",
-  "date": null
+  "date": "2019-08-20"
  },
  {
   "version": "1.4.04",
@@ -843,7 +1251,7 @@
   "version": "1.3.96",
   "title": "Patch Notes 1.3.96",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.3.96",
-  "date": null
+  "date": "2019-07-23"
  },
  {
   "version": "1.3.94",
@@ -861,7 +1269,7 @@
   "version": "1.3.90",
   "title": "Patch Notes 1.3.90",
   "link": "https://mobilelegends.fandom.com/wiki/Patch_Notes_1.3.90",
-  "date": null
+  "date": "2019-06-27"
  },
  {
   "version": "1.3.88",
